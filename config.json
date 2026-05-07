@@ -1,0 +1,7 @@
+{
+    "openai_api_key": "your-openai-api-key-here",
+    "gpt_model": "gpt-4o-mini",
+    "grok_api_key": "your-groq-api-key-here",
+    "max_tokens": 10000,
+    "max_tokens_1": 8192
+}
